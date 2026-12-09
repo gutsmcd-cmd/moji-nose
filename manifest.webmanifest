@@ -1,0 +1,39 @@
+{
+ "name": "Text on Photo",
+ "short_name": "Text on Photo",
+ "description": "Put text on a photo. Nothing is uploaded. Free, no ads, no login, offline.",
+ "start_url": "/text-on-photo/",
+ "display": "standalone",
+ "background_color": "#FFF5F8",
+ "theme_color": "#BE185D",
+ "lang": "en",
+ "scope": "/text-on-photo/",
+ "id": "/text-on-photo/",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/text-on-photo/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/text-on-photo/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/text-on-photo/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/text-on-photo/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
